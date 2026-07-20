@@ -17,7 +17,7 @@
 - Calendly
 
 # Technology 
--React,
+-React
 -Node.js
 -MongoDB.
 
